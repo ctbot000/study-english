@@ -1297,6 +1297,20 @@ with a speaker` says neither.
 - ✓ The robot should say the answer out loud.
 - ✓ The answer should play through the speakers.
 
+### `disturbing` means upsetting; a thing that hinders you `gets in the way`
+
+`disturbing` describes something that troubles or shocks you: *a disturbing
+news story*, *disturbing images*. Said of a button or a banner, it sounds as if
+the thing were upsetting to look at. For something that hinders what you are
+trying to do, say it `gets in the way`; for something that pulls your attention
+away, `distracting`; for something mildly irritating, `annoying`. The verb
+`disturb` is fine for interrupting someone: *Do not disturb.*
+
+- ✗ The pop-up in the corner is disturbing.
+- ✓ The pop-up in the corner gets in the way.
+- ✓ The blinking banner is distracting.
+- ✓ The war photos were disturbing. — upsetting, the sense the word has
+
 ## Spelling
 
 ### Greek `rh` and `th` survive in English where Romance spellings drop them
