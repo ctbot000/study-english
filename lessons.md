@@ -383,12 +383,16 @@ a setting where *someone else* acts — a game, an app, a page — use `where` o
 
 ### A long chain of nouns reads better as a clause
 
-English lets a noun modify the next one, but three or four in a row before a
-gerund turn into a puzzle: the reader has to work out which noun does what to
-which. Say it as a clause instead, with a verb and a time.
+English lets a noun modify the next one, but three or four in a row turn into a
+puzzle: the reader has to work out which noun does what to which. It is worst
+when the chain ends in a gerund or in a noun made from a verb (*-tion*, *-ment*,
+*-al*), which hides the action itself. Say it as a clause instead, with the verb
+back and, where it matters, who does it and when.
 
 - ✗ Replace weekly password expiry checking with first failed login locking.
 - ✓ Instead of checking passwords for expiry every week, lock the account after the first failed login.
+- ✗ The new player reward announcement timing is still open.
+- ✓ We still have to decide when to announce the rewards for new players.
 
 Two nouns are fine (*a password check*); past that, unpack the chain into
 *who does what, when*.
