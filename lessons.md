@@ -347,6 +347,18 @@ When a number says how many extra things are wanted, the number comes first and
 more time*. The rule is only about the collision with a number, and it holds for
 the other quantity words too: *two fewer chairs*, *three extra chairs*.
 
+### A rate with `per` follows the number; a bare number takes no modifier
+
+A `per` phrase says how much each one gets, and it goes after the number:
+*two per family*, *$10 per person*. The hyphenated form, *per-family* or
+*per-person*, is a modifier, so it needs a noun after it: *a per-family limit*.
+Neither it nor an ordinary adjective such as `total` can sit on a bare number;
+name what the number counts.
+
+- ✗ The parking limit changed from total 50 to per-family 2.
+- ✓ The parking limit changed from 50 in total to 2 per family.
+- ✓ The total limit of 50 cars became a per-family limit of 2.
+
 ### What a thing is for takes a relative clause, not a bare `-ing` modifier
 
 An `-ing` phrase after a noun says what that particular thing happens to be
