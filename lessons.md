@@ -1477,3 +1477,14 @@ the subject, and let its verb say what it does.
 - ✓ When a guest breaks a glass, the bartender should shout a warning.
 - ✗ When the dog finds the ball, it should get a treat that the owner gives.
 - ✓ When the dog finds the ball, the owner should give it a treat.
+
+### For trying and failing, say `can't seem to`, not `doesn't seem to`
+
+`doesn't seem to` + verb says what appears to be happening; it does not say
+anyone is unable to do it. When someone keeps trying and fails, put the
+inability in: `can't seem to` + verb, or `doesn't seem (to be) able to` + verb.
+
+- ✗ The goalie doesn't seem to stop the ball.
+- ✓ The goalie can't seem to stop the ball.
+- ✓ The goalie doesn't seem able to stop the ball.
+- ✓ The printer doesn't seem to be working. *(what appears to be happening, no attempt)*
