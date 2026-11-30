@@ -1315,6 +1315,16 @@ away, `distracting`; for something mildly irritating, `annoying`. The verb
 - ✓ The blinking banner is distracting.
 - ✓ The war photos were disturbing. — upsetting, the sense the word has
 
+### `general` means broad or overall; "the usual kind" is `typical` or `standard`
+
+`general` describes what covers a lot or is not specific: a general rule,
+general knowledge, in general. To mean the ordinary kind that most examples of
+something share, say `typical`, `standard` or `classic`.
+
+- ✗ She wants a general fantasy cover for her novel, like other bestsellers'.
+- ✓ She wants a typical fantasy cover for her novel, like other bestsellers'.
+- ✓ The guide gives a general overview of fantasy covers. — broad, not detailed
+
 ## Spelling
 
 ### Greek `rh` and `th` survive in English where Romance spellings drop them
