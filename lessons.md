@@ -1267,7 +1267,8 @@ a plain verb with the thing that grows.
 - ✓ We should expand the menu. / We should add more dishes to the menu.
 
 `further` is the word when one expansion follows another: *expand the menu
-further*.
+further*. The same goes for verbs of making better: once a recipe is
+improved, *improve it further*, not *improve it more*.
 
 ### A `quiz` is the whole test; one item in it is a `question`
 
