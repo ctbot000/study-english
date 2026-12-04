@@ -1326,6 +1326,17 @@ something share, say `typical`, `standard` or `classic`.
 - ✓ She wants a typical fantasy cover for her novel, like other bestsellers'.
 - ✓ The guide gives a general overview of fantasy covers. — broad, not detailed
 
+### To point back to a whole statement or request, use `that`, not `it`
+
+`it` stands for a noun already named. When what you point back to is a whole
+statement, request or suggestion, use `that` (or `this`): *in addition to
+that*, *on top of that*, *apart from that*, *after that*. With `it`, the reader
+looks for a noun it could mean.
+
+- ✗ Fix the leak first. In addition to it, check the other pipes.
+- ✓ Fix the leak first. In addition to that, check the other pipes.
+- ✓ Fix the leak first. On top of that, check the other pipes.
+
 ## Spelling
 
 ### Greek `rh` and `th` survive in English where Romance spellings drop them
