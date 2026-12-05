@@ -812,6 +812,14 @@ by what the name leaves out, which is usually who uses it or what it is for.
 The same goes for a relative clause: *a scheduler that schedules jobs* says half
 as much as *a scheduler that retries failed jobs overnight*.
 
+An acronym repeats its noun the same way when that noun comes after it again. The
+last letter usually is the noun already, so *an LLM model* is *a large language
+model model*, like *ATM machine* or *PIN number*.
+
+- ✗ Which LLM model answers fastest?
+- ✓ Which LLM answers fastest?
+- ✓ Which language model answers fastest?
+
 ### `provide` takes a thing, not an activity with its own object
 
 `provide` names what is supplied, so its object is a noun. An `-ing` phrase that
@@ -1024,6 +1032,18 @@ needs a singular countable noun after it. For several more things, drop the
 
 The exception is a number between them, which makes the group one bundle:
 *another two chairs*, *another three days*.
+
+### `the following` never takes `-s`, even for several things
+
+Used on its own as a noun, *the following* stays the same for one thing or many.
+Only the verb shows the number: `is` for one thing, `are` for several.
+
+- ✗ The followings are the steps to set it up.
+- ✓ The following are the steps to set it up.
+- ✓ The following is the one step left.
+- ✓ The following steps set it up. — before a noun, as an adjective
+
+`as follows` never changes either: *the steps are as follows*, not *as follow*.
 
 ### A plural noun is `they` in the next sentence, not `it`
 
