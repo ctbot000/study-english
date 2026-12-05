@@ -994,6 +994,16 @@ uncountable (*the puzzle needs more challenge*), and the plural names separate
 tasks or obstacles. To ask for something to be harder, the adjective is usually
 the most natural: *the puzzle should be more challenging*.
 
+`communication` splits the same way. Talking with someone, and how well it goes,
+is uncountable: *communication between the teams should be clearer*. The plural
+names messages sent or the systems that carry them: *radio communications*. For
+how a person or a character talks, the verb is usually the most natural: *the
+tour guide should talk more naturally*.
+
+- ✗ The communications with the chatbot feel stiff.
+- ✓ Communication with the chatbot feels stiff.
+- ✓ The chatbot should talk more naturally.
+
 - ✗ The last level needs more challenges.
 - ✓ The last level should be more challenging.
 
