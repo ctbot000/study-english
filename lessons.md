@@ -1540,3 +1540,13 @@ inability in: `can't seem to` + verb, or `doesn't seem (to be) able to` + verb.
 - ✓ The goalie can't seem to stop the ball.
 - ✓ The goalie doesn't seem able to stop the ball.
 - ✓ The printer doesn't seem to be working. *(what appears to be happening, no attempt)*
+
+### A weapon that hits from a distance is `ranged`, not `remote`
+
+`remote` means far away or controlled from a distance: a remote village, a
+remote control, remote work. For a weapon, an attack or a unit that strikes
+from afar, the word is `ranged`; its opposite is `melee` (or `close-range`).
+
+- ✗ The archer is a remote fighter.
+- ✓ The archer is a ranged fighter.
+- ✓ The drone is flown by remote control. *(controlled from a distance)*
