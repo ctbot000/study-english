@@ -50,6 +50,14 @@ does take `the`.
 - ✓ The bus leaves from gate 3. / The bus leaves from the third gate.
 - ✓ The answer is on page 12, in chapter 2.
 
+Headline style is the one place articles drop out: commit subjects, ticket
+titles, button labels, headlines. A message to a person is ordinary prose, so
+the article comes back even when the request copies a commit subject's wording.
+
+- ✓ `Add login button` — as a commit subject
+- ✗ Please add login button.
+- ✓ Please add a login button.
+
 ### Some names still take `the`
 
 Most proper nouns take no article — `Korea`, `Slack`, `Kubernetes`. The exception
