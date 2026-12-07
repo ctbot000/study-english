@@ -1588,3 +1588,15 @@ from afar, the word is `ranged`; its opposite is `melee` (or `close-range`).
 - ✗ The archer is a remote fighter.
 - ✓ The archer is a ranged fighter.
 - ✓ The drone is flown by remote control. *(controlled from a distance)*
+
+### `explanation` takes `of`, not `on`
+
+An `explanation` or a `description` attaches to its topic with `of`: an
+explanation of the rules, a description of how the engine starts. `on` belongs
+to nouns for material about a subject (information, advice, a lecture, a
+book), not to `explanation`. Often the verb is simpler still: `explain how`.
+
+- ✗ The manual gives a short explanation on how the valve opens.
+- ✓ The manual gives a short explanation of how the valve opens.
+- ✓ The manual explains how the valve opens.
+- ✓ The museum hosts a lecture on how the valve was invented. *(a lecture on a subject)*
