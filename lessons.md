@@ -1375,6 +1375,18 @@ looks for a noun it could mean.
 - ✓ Fix the leak first. In addition to that, check the other pipes.
 - ✓ Fix the leak first. On top of that, check the other pipes.
 
+### For a cost beyond what you already pay, say `on top of`, not `not including`
+
+`not including X` labels an amount that leaves X out: *the room is $90 a night,
+not including breakfast*. To ask whether something costs more than what you
+already pay for, put the extra cost `on top of` that payment, or ask whether it
+is billed `separately from` it.
+
+- ✗ Does the parking cost an extra fee, not including the ticket I bought?
+- ✓ Does the parking cost extra, on top of the ticket I bought?
+- ✓ Is the parking billed separately from the ticket?
+- ✓ The ticket is $40, not including parking. *(an amount that leaves something out)*
+
 ## Spelling
 
 ### Greek `rh` and `th` survive in English where Romance spellings drop them
