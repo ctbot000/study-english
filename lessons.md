@@ -1387,6 +1387,18 @@ is billed `separately from` it.
 - ✓ Is the parking billed separately from the ticket?
 - ✓ The ticket is $40, not including parking. *(an amount that leaves something out)*
 
+### `a diagnosis` is the conclusion; `diagnostics` are what lead to it
+
+`diagnosis` is the finding about what is wrong, and it is countable: *a
+diagnosis*, *the diagnosis*. The checks, logging and extra output added so
+that a problem explains itself are `diagnostics` (plural), or `diagnostic
+output`. So what you add to code is diagnostics; what you reach from them is
+a diagnosis.
+
+- ✗ Add diagnosis to the backup script so we can see why it stalls.
+- ✓ Add diagnostics to the backup script so we can see why it stalls.
+- ✓ The extra logging led to a quick diagnosis: the disk was full.
+
 ## Spelling
 
 ### Greek `rh` and `th` survive in English where Romance spellings drop them
