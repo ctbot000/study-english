@@ -1504,7 +1504,9 @@ alone — *anyone can open ___* — and the gap is where the noun belongs.
 
 With a modal or an auxiliary (`should`, `can`, `will`, `has`, `is`), a mid-sentence
 adverb like `also` sits right after it, not in front of it. With no auxiliary, it
-goes before the main verb — but after `be`.
+goes before the main verb — but after `be`. It never goes between a verb and its
+object, a slot some languages allow; that holds for a request too, which has no
+auxiliary, so `also` comes first or `too` goes at the end.
 
 - ✗ The report also should list the errors.
 - ✓ The report should also list the errors.
@@ -1512,6 +1514,8 @@ goes before the main verb — but after `be`.
 - ✓ She has never missed a meeting.
 - ✓ The report also lists the errors. — no auxiliary: before the verb
 - ✓ The report is also late. — after `be`
+- ✗ Please send also the logs.
+- ✓ Please also send the logs. / Please send the logs too.
 
 Putting the adverb before the auxiliary is not wrong in every case — it can stress
 the auxiliary (*it also **can** be used offline*) — but as the plain order it
