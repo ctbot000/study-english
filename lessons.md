@@ -1399,6 +1399,18 @@ a diagnosis.
 - ✓ Add diagnostics to the backup script so we can see why it stalls.
 - ✓ The extra logging led to a quick diagnosis: the disk was full.
 
+### `a touch` is the act; the thing you touch is a `button` or a `control`
+
+As a noun, `touch` is the act of touching (*a light touch*, *at the touch of a
+button*). It does not name the thing on the screen you press, so it cannot
+stand beside `key` as a second kind of control. Name the control: `a button`,
+`an on-screen button`, `a touch control`; and say where it is with `on touch
+screens`.
+
+- ✗ The quiz needs a dedicated key or touch for skipping a question.
+- ✓ The quiz needs a dedicated key, or a button on touch screens, for skipping a question.
+- ✓ The lights come on at the touch of a button. *(the act of touching)*
+
 ## Spelling
 
 ### Greek `rh` and `th` survive in English where Romance spellings drop them
