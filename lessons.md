@@ -1628,3 +1628,18 @@ book), not to `explanation`. Often the verb is simpler still: `explain how`.
 - ✓ The manual gives a short explanation of how the valve opens.
 - ✓ The manual explains how the valve opens.
 - ✓ The museum hosts a lecture on how the valve was invented. *(a lecture on a subject)*
+
+### A thing that links two others `connects` them; `connected between` is wiring talk
+
+`connect` takes both ends as its objects: *the walkway connects the two
+stations*, *the road connects the village to the coast*. `between` goes with
+the noun, or with a verb of position: *a connection between the stations*, *a
+walkway between them*, *the road runs between them*. `connected between A and
+B` is circuit language, for a part wired across two points; anywhere else it
+reads as the two patterns run together.
+
+- ✗ The new walkway is connected between the two stations.
+- ✓ The new walkway connects the two stations.
+- ✓ The new walkway runs between the two stations.
+- ✓ There is now a walkway between the two stations.
+- ✓ A resistor is connected between the two terminals. *(wiring a circuit)*
