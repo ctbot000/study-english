@@ -407,7 +407,7 @@ Two nouns are fine (*a password check*); past that, unpack the chain into
 
 ## Prepositions
 
-### Things are `on` a screen or a page, not `in` it
+### Things are `on` a screen or a page, but `in` a document
 
 Use `on` for a surface or a device: *on the screen*, *on a phone*, *on a laptop*,
 *on a touch screen*, *on a server*. A page is a surface too: *on the settings
@@ -418,6 +418,14 @@ browser*, *in an app*, *in the terminal*, *in a dialog*.
 - ✓ Make it work on a touch screen.
 - ✗ Show the order history in the account page.
 - ✓ Show the order history on the account page.
+
+A document or a file holds its words, so what is written there is `in` it: *in
+the docs*, *in the README*, *in the manual*, *in the report*. The site or
+service that hosts the documents is the surface: *on the wiki*, *on GitHub*.
+
+- ✗ The setup steps are on the manual.
+- ✓ The setup steps are in the manual.
+- ✓ The manual is on the company wiki. — the site it lives on
 
 ### An island is somewhere you are `on`, not `in`
 
@@ -446,7 +454,7 @@ produces and use `in`.
 
 The same device takes either one, and the choice changes the meaning: *show the
 map on the tablet* paints pixels on its screen, while *read the map from the
-tablet* pulls the file off it. See [Things are `on` a screen, not `in` it] for
+tablet* pulls the file off it. See [Things are `on` a screen or a page] for
 the display sense, and [Do not chain the same preposition] for keeping `from`
 reserved for the real source.
 
@@ -1085,6 +1093,13 @@ thing. To speak of the members one at a time, say `each`.
 - ✗ Order three shelves. It can be fixed to the wall.
 - ✓ Order three shelves. They can be fixed to the wall.
 - ✓ Order three shelves. Each can hold ten books. — one at a time
+
+And the noun has to be there: `they` and `their` point back to a group already
+named, so they cannot bring a new one in. When the sentence before names only
+the event or the place, name the group itself.
+
+- ✗ I watched the race yesterday. Rank their times.
+- ✓ I watched the race yesterday. Rank the runners by their times.
 
 ### `each` gives one apiece; `one … one` speaks of a single case
 
