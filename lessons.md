@@ -895,6 +895,20 @@ clause at `worth` leaves it unfinished.
 
 The adjective that can stand alone is `worthwhile`: *the trip was worthwhile*.
 
+### `no point` takes `in` + `-ing`, not `to` + a verb
+
+`point` meaning "purpose" is followed by `in` and an `-ing` form; `what's the
+point` also takes `of` + `-ing`. A `to`-infinitive after it is not idiomatic.
+
+- ✗ There is no point to wait for the bus now.
+- ✓ There is no point in waiting for the bus now.
+- ✗ I don't see the point to learn every shortcut.
+- ✓ I don't see the point in learning every shortcut.
+- ✓ What's the point of keeping old receipts?
+
+Speech often drops the `in`: *there's no point waiting*. `to` can follow `point`
+only before a noun: *there's a point to all this*.
+
 ### A possessive stands alone when its noun is understood: `the other shop's`
 
 When a phrase points back to a noun already named, meaning "X's ones", keep the
