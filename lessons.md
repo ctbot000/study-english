@@ -968,6 +968,19 @@ another, say `how much it looks like`.
 - ✓ Tell me whether this mushroom looks poisonous.
 - ✓ Tell me how much this mushroom looks like a poisonous one.
 
+### `myself` points back to `I`; the doer after a passive `by` is `me`
+
+A reflexive pronoun (`myself`, `yourself`, `themselves`) refers back to a
+subject in its own clause. A passive, or a fragment with no `I` in it, gives
+it nothing to point to, so the doer after `by` takes the object form: `me`.
+To stress that you did something yourself, keep `I` as the subject and add
+`myself`. `by myself` on its own means "alone, without help".
+
+- ✗ The invoices were reviewed by myself.
+- ✓ The invoices were reviewed by me.
+- ✓ I reviewed the invoices myself.
+- ✓ I reviewed the invoices by myself. *(alone, with no one helping)*
+
 ## Countable and uncountable nouns
 
 ### `practice` takes no plural in the "training" sense
