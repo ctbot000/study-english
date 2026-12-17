@@ -646,7 +646,7 @@ After a verb, a bare `all` sounds cut off. Say `it all`, `them all`,
 - ✓ Don't eat it all. / Don't eat everything.
 - ✓ All of it is gone. — fine as a subject with `of it`
 
-### A date range takes one marker, not two
+### A range takes one marker, not two; an end alone takes `up to`
 
 `from … to`, `through`, and `between … and` each mark a span on their own.
 `during` marks one too, so putting it in front of another says the same thing
@@ -659,6 +659,13 @@ twice.
 
 Keep `during` for a single period — *during the outage*, *during the holidays* —
 and let `from … to` or `through` carry a range that names both ends.
+
+When only the end is named — how far something got — use `up to` or `through`.
+A bare `to` wants its `from`.
+
+- ✗ The draft is finished to section 5.
+- ✓ The draft is finished up to section 5.
+- ✓ The draft is finished through section 5. — says plainly that section 5 is done too
 
 ### A distance from a point is `more than N from` it, not `above N from` it
 
@@ -1670,7 +1677,7 @@ book), not to `explanation`. Often the verb is simpler still: `explain how`.
 - ✓ The manual explains how the valve opens.
 - ✓ The museum hosts a lecture on how the valve was invented. *(a lecture on a subject)*
 
-### A thing that links two others `connects` them; `connected between` is wiring talk
+### You connect `to` a network; a thing that links two others `connects` them
 
 `connect` takes both ends as its objects: *the walkway connects the two
 stations*, *the road connects the village to the coast*. `between` goes with
@@ -1684,3 +1691,19 @@ reads as the two patterns run together.
 - ✓ The new walkway runs between the two stations.
 - ✓ There is now a walkway between the two stations.
 - ✓ A resistor is connected between the two terminals. *(wiring a circuit)*
+
+Joining a network, a server or a call is `connect to` it. `connect with` is for
+getting in touch with people.
+
+- ✗ My phone won't connect with the hotel Wi-Fi.
+- ✓ My phone won't connect to the hotel Wi-Fi.
+- ✓ The conference is a good chance to connect with other teachers.
+
+### Your own top folder is your `home folder`, not `root`
+
+`root` is the top of the whole disk, or the administrator account on Unix. The
+folder that belongs to one account — `/Users/<name>` on a Mac,
+`C:\Users\<name>` on Windows — is its `home folder` (or `home directory`).
+
+- ✗ The photos are in my account's root, under Pictures.
+- ✓ The photos are in my home folder, under Pictures.
