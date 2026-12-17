@@ -39,8 +39,13 @@ of several and it does not matter which.
 - ✗ Pick different font.
 - ✓ Pick a different font. — any one will do
 
-Plurals and uncountable nouns are the exception: *Send me the reports* or
-*Send me reports* are both fine.
+Plurals and uncountable nouns are the exception, but only when they mean *any*
+or *in general*: *Send me reports* asks for reports of any kind. Once the
+listener knows which ones you mean, `the` comes back, and a plural possessive is
+no different.
+
+- ✗ The handbook should list teachers' phone numbers. — this school's teachers
+- ✓ The handbook should list the teachers' phone numbers.
 
 A noun followed by its number is another exception. The number makes it a name,
 and a name takes no article. An ordinal in front works the other way round and
@@ -543,6 +548,12 @@ description of two things sitting together.
 `the same as`, `similar to`, `identical to`, `equal to`, `different from`. Only
 `compare` takes both, with a difference in meaning: *compare X to Y* likens them,
 *compare X with Y* examines them side by side.
+
+Do not leave the partner out either. `the same` alone points back to something
+already mentioned; when what it should match has not come up yet, name it.
+
+- ✗ Print the new flyer with the same look. — the same as what?
+- ✓ Print the new flyer so it looks the same as the old one.
 
 ### What you compare with needs `like`, `as` or `unlike` in front of it
 
