@@ -854,7 +854,7 @@ model model*, like *ATM machine* or *PIN number*.
 - ✓ Which LLM answers fastest?
 - ✓ Which language model answers fastest?
 
-### `provide` takes a thing, not an activity with its own object
+### `provide` takes a thing, not an activity with its own object, a question or a range
 
 `provide` names what is supplied, so its object is a noun. An `-ing` phrase that
 carries an object of its own, such as *tracking your workouts*, is an activity
@@ -876,6 +876,15 @@ cannot follow `provide`. Use a verb that takes an answer: `show`, `tell`,
 
 - ✗ The dashboard provides which team spent how much.
 - ✓ The dashboard shows how much each team spent.
+
+A `from … to` range is not a thing either: it says where something starts and
+ends, not what it is. Name the thing and let the range follow it, or use a verb
+that spans, such as `cover` or `go`.
+
+- ✗ The guide provides from setup to deployment.
+- ✓ The guide provides steps from setup to deployment.
+- ✓ The guide covers everything from setup to deployment.
+- ✓ The guide goes from setup to deployment.
 
 ### In `for X to do`, X is the one doing it
 
@@ -1470,6 +1479,19 @@ screens`.
 - ✗ The quiz needs a dedicated key or touch for skipping a question.
 - ✓ The quiz needs a dedicated key, or a button on touch screens, for skipping a question.
 - ✓ The lights come on at the touch of a button. *(the act of touching)*
+
+### `advanced` means beyond the basics; `advance` before a noun means beforehand
+
+Both come from the verb `advance`, but in front of a noun they say different
+things. `advanced` is far along: harder, later, beyond the basics. `advance` as
+a modifier means given or done before the event.
+
+- ✗ The workshop ends with advance exercises.
+- ✓ The workshop ends with advanced exercises. — harder ones
+- ✓ The hotel asks for advance payment. — paid before the stay
+- ✓ We got advance notice of the outage. — told before it happened
+
+`basic` pairs with `advanced`: *from basic to advanced topics*.
 
 ## Spelling
 
