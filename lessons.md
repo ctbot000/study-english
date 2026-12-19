@@ -115,6 +115,14 @@ where work happens are treated like `at school` or `in bed`: no article.
 The article comes back with a noun that names one specific thing: *the CI run
 for that commit*, *the production database*, *the staging server*.
 
+### `On second thought` is a fixed phrase with no article
+
+The idiom for changing your mind is `on second thought` (British English also
+says `on second thoughts`). Adding `a` breaks the fixed phrase.
+
+- ✗ On a second thought, let's take the train instead.
+- ✓ On second thought, let's take the train instead.
+
 ## Verb forms
 
 ### Third person singular takes `-s`
@@ -409,6 +417,15 @@ back and, where it matters, who does it and when.
 
 Two nouns are fine (*a password check*); past that, unpack the chain into
 *who does what, when*.
+
+### Adjectives joined by `and` keep the same degree
+
+When one adjective of a pair is comparative, make the other comparative too. A
+mixed pair reads as if only the first word compares.
+
+- ✗ We need a better and cheap supplier.
+- ✓ We need a better and cheaper supplier.
+- ✓ We need a better, cheaper supplier.
 
 ## Prepositions
 
@@ -1001,6 +1018,16 @@ To stress that you did something yourself, keep `I` as the subject and add
 - ✓ I reviewed the invoices myself.
 - ✓ I reviewed the invoices by myself. *(alone, with no one helping)*
 
+### `as … as possible` and `as … as you can` are two patterns; use one
+
+Each is complete and means "to the greatest degree": *as clear as possible*,
+*as clear as you can*. The word being stretched goes between the two `as`.
+Chaining the endings (`… as possible as you can`) says it twice.
+
+- ✗ Make the charts clear as possible as you can.
+- ✓ Make the charts as clear as possible.
+- ✓ Make the charts as clear as you can.
+
 ## Countable and uncountable nouns
 
 ### `practice` takes no plural in the "training" sense
@@ -1515,6 +1542,17 @@ a modifier means given or done before the event.
 - ✓ We got advance notice of the outage. — told before it happened
 
 `basic` pairs with `advanced`: *from basic to advanced topics*.
+
+### `whole` goes with a singular noun; for a plural, use `all`
+
+`the whole` means all of one thing: *the whole book*, *the whole morning*. For
+every member of a group, use `all (the)` with the plural, or `every` with the
+singular.
+
+- ✗ We repainted the whole rooms on the second floor.
+- ✓ We repainted all the rooms on the second floor.
+- ✓ We repainted every room on the second floor.
+- ✓ We repainted the whole house. — one thing, all of it
 
 ## Spelling
 
