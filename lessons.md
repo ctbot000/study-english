@@ -1554,6 +1554,20 @@ singular.
 - ✓ We repainted every room on the second floor.
 - ✓ We repainted the whole house. — one thing, all of it
 
+### A `screenshot` is the picture you took; what comes up is a `screen`, a `dialog` or a `message`
+
+The thing that appears in an app is a screen, a dialog, a window or an error
+message. The screenshot is only your picture of it, so it cannot be what
+appears. And something has to do the showing: give `show` the app as its
+subject, or say the screen `comes up` or that you `get` it. `X is showing` with
+nothing after it means that X can be seen, as in *your price tag is showing*.
+
+- ✗ When I press Save, the following screenshot is showing.
+- ✓ When I press Save, this dialog comes up. *(a screenshot attached)*
+- ✓ When I press Save, the app shows the error below.
+- ✓ When I press Save, I get this screen.
+- ✓ Here is a screenshot of what comes up when I press Save.
+
 ## Spelling
 
 ### Greek `rh` and `th` survive in English where Romance spellings drop them
