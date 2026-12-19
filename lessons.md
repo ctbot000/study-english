@@ -1568,6 +1568,18 @@ nothing after it means that X can be seen, as in *your price tag is showing*.
 - ✓ When I press Save, I get this screen.
 - ✓ Here is a screenshot of what comes up when I press Save.
 
+### A task with no complications is `straightforward`, not `straight`
+
+`straight` is about lines and directness: *a straight road*, *go straight
+home*, *a straight answer* (an honest one), *a straight swap* (one thing for
+another, nothing added). It does not mean easy. For a job, fix or process that
+holds no surprises, say `straightforward`, or simply `simple` or `easy`.
+
+- ✗ Replacing the battery is a straight job.
+- ✓ Replacing the battery is a straightforward job.
+- ✓ Replacing the battery is a simple job.
+- ✓ She gave me a straight answer. — honest and direct
+
 ## Spelling
 
 ### Greek `rh` and `th` survive in English where Romance spellings drop them
