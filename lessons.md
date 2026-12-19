@@ -1077,6 +1077,16 @@ tour guide should talk more naturally*.
 - ✗ The last level needs more challenges.
 - ✓ The last level should be more challenging.
 
+`representation` splits the same way. Being represented, or showing in
+general, is uncountable: *fair representation on the board*. A picture,
+chart or model of something is countable: *a visual representation of the
+results*, *two visual representations*. For pictures in a document,
+`visuals`, or naming them, is usually more natural.
+
+- ✗ The report should include visual representation.
+- ✓ The report should include visual representations.
+- ✓ The report should include charts and diagrams.
+
 ### `lightning` and `thunder` take no plural; count `bolts` and `claps`
 
 `lightning` is the light and `thunder` the sound, as a mass, so neither takes
@@ -1112,6 +1122,19 @@ needs a singular countable noun after it. For several more things, drop the
 
 The exception is a number between them, which makes the group one bundle:
 *another two chairs*, *another three days*.
+
+### `as many` counts things; `as much` measures an amount
+
+`as many … as` goes with plural countable nouns and `as much … as` with
+uncountable ones, as `many` and `much` do. To ask for the most things, put
+`as many` before the noun. After the object, `as much as you can` means "as
+far or as often as you can": it suits verbs of activity (*use*, *practise*,
+*rest*), not verbs that want a count, such as *add* or *include*.
+
+- ✗ The slides should include charts as much as you can.
+- ✓ The slides should include as many charts as you can.
+- ✓ Use the projector as much as you can. — how often, not how many
+- ✓ Add as much detail as you can. — `detail` is uncountable here
 
 ### `the following` never takes `-s`, even for several things
 
