@@ -135,6 +135,15 @@ thing — even when a long phrase separates them.
 - ✗ The list of failed jobs get longer every day.
 - ✓ The list of failed jobs gets longer every day. — the subject is *list*, not *jobs*
 
+A modal (`can`, `should`, `will`, `must`, `may`) takes the `-s` away: the verb
+after it is always the bare form, whatever the subject. `also` or another adverb
+in between changes nothing.
+
+- ✗ The app should also supports offline mode.
+- ✓ The app should also support offline mode.
+- ✗ She can speaks three languages.
+- ✓ She can speak three languages.
+
 ### Intransitive verbs have no passive
 
 Some verbs describe something the subject simply does, with nothing done to it.
@@ -1114,6 +1123,19 @@ results*, *two visual representations*. For pictures in a document,
 - ✓ The report should include visual representations.
 - ✓ The report should include charts and diagrams.
 
+### A way of communicating takes no plural: `by text and voice`
+
+Named as a channel or mode, `text`, `voice`, `email`, `phone` and `video` are
+bare singulars after `by` (or `in`, `over`): *reply by text*, *ask by voice*,
+*meet over video*. The plurals name separate things: `texts` are individual
+messages, `voices` are different speakers or singers. `through` with the plural
+reads as "through some particular messages".
+
+- ✗ The assistant answers through texts and voices.
+- ✓ The assistant answers by text and voice.
+- ✓ The assistant answers in text or out loud.
+- ✓ She sent me three texts. — separate messages
+
 ### `lightning` and `thunder` take no plural; count `bolts` and `claps`
 
 `lightning` is the light and `thunder` the sound, as a mass, so neither takes
@@ -1493,6 +1515,18 @@ looks for a noun it could mean.
 - ✗ Fix the leak first. In addition to it, check the other pipes.
 - ✓ Fix the leak first. In addition to that, check the other pipes.
 - ✓ Fix the leak first. On top of that, check the other pipes.
+
+### `for a start` opens an argument; the first stage of a plan is `to begin with`
+
+`for a start` introduces the first of several reasons, usually in a complaint or
+a debate: *for a start, it is too expensive*. To say what a plan or product
+covers in its first version, use `to begin with`, `initially`, `at first` or
+`for now`.
+
+- ✗ The app will support English and Spanish for a start.
+- ✓ The app will support English and Spanish to begin with.
+- ✓ Initially, the app will support English and Spanish.
+- ✓ I don't like this plan. For a start, it ignores the budget. — first reason
 
 ### For a cost beyond what you already pay, say `on top of`, not `not including`
 
