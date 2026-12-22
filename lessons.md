@@ -436,6 +436,19 @@ mixed pair reads as if only the first word compares.
 - ✓ We need a better and cheaper supplier.
 - ✓ We need a better, cheaper supplier.
 
+### Verbs joined by `and` in one description keep the same form
+
+A clause that describes what you want often holds two verbs. Give both the same
+plain form. Switching to `should` for the second one breaks the pair, and the
+reader takes it for a separate rule.
+
+- ✗ We want a helmet that protects the neck and should weigh very little.
+- ✓ We want a helmet that protects the neck and weighs very little.
+
+The whole description is already a requirement, so `should` adds nothing inside
+it. If the second point really is a separate rule, give it its own sentence:
+*It should weigh very little.*
+
 ## Prepositions
 
 ### Things are `on` a screen or a page, but `in` a document
