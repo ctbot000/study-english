@@ -1887,3 +1887,17 @@ folder that belongs to one account — `/Users/<name>` on a Mac,
 
 - ✗ The photos are in my account's root, under Pictures.
 - ✓ The photos are in my home folder, under Pictures.
+
+### `Silent` means no sound at all; too little sound is `quiet`
+
+`silent` is an absolute, like `empty` or `dead`: there is nothing to hear. So a
+thing that can be heard, only not well enough, is not `too silent` but `too
+quiet`, or its volume is `too low`. The way up is `louder`, not "less silent".
+
+- ✗ The kitchen timer is too silent, so I burnt the bread again.
+- ✓ The kitchen timer is too quiet, so I burnt the bread again.
+- ✓ The kitchen timer was silent. Its battery had died. *(no sound at all)*
+- ✓ Could you make the timer a bit louder?
+
+`too silent` does exist, but for silence that feels wrong: *the forest was too
+silent, as if every bird had left*.
