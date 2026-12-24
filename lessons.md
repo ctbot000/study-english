@@ -1740,6 +1740,22 @@ the clause. Putting a pronoun back in its place says it twice.
 Korean fills that slot naturally; English leaves it empty. Read the clause
 alone — *anyone can open ___* — and the gap is where the noun belongs.
 
+### A place followed by a whole sentence takes `where`, not `that`
+
+`that` stands for the missing subject or object of the clause after it. When
+nothing is missing, because the clause is already a complete sentence, `that`
+has no job to do. If the noun is a place or a setting, the link is `where` (or
+`in which`, `on which`).
+
+- ✗ We stayed in a village that nobody locks their doors.
+- ✓ We stayed in a village where nobody locks their doors.
+- ✗ She runs a café that every cup is handmade.
+- ✓ She runs a café where every cup is handmade.
+- ✓ She runs a café that sells handmade cups. — `that` is the subject of `sells`
+
+Read the clause on its own: *nobody locks their doors* is a sentence already, so
+it needs `where`; *sells handmade cups* lacks a subject, so `that` fits.
+
 ### `also`, `always`, `only` and `never` go after the first auxiliary
 
 With a modal or an auxiliary (`should`, `can`, `will`, `has`, `is`), a mid-sentence
