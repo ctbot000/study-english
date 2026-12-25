@@ -281,6 +281,19 @@ the shorter and more natural form is an object plus a `to`-infinitive.
 `hope` has no object-plus-infinitive form, so it keeps the clause: *we hoped
 (that) the rain would stop*, not *we hoped the rain to stop*.
 
+### A plain present states a fact; to ask for a change, use `should` or `have`
+
+A simple present sentence about a program or a character says that it already
+behaves that way. When you are describing how you want it to behave, the reader
+cannot tell the wish from a report, and may think nothing needs doing.
+
+- ✗ The shopkeeper also sells umbrellas. *(meant as a request)*
+- ✓ The shopkeeper should also sell umbrellas.
+- ✓ Have the shopkeeper sell umbrellas too.
+
+Every wish in the sentence needs it, not only the first: *the umbrellas should be
+blue, and they should fold flat*, not *and they fold flat*.
+
 ## Word order and modifiers
 
 ### A superlative goes in front of the whole noun phrase
@@ -1626,6 +1639,27 @@ holds no surprises, say `straightforward`, or simply `simple` or `easy`.
 - ✓ Replacing the battery is a straightforward job.
 - ✓ Replacing the battery is a simple job.
 - ✓ She gave me a straight answer. — honest and direct
+
+### What can be eaten is `edible`; `eatable` only judges the taste
+
+`edible` says that something is food, or safe to eat: *edible flowers*, *an edible
+cup*. `eatable` is rarer and means just about good enough to eat. In everyday
+speech, *you can eat it* is the simplest of all.
+
+- ✗ The cake has eatable candles.
+- ✓ The cake has edible candles.
+- ✓ The cake has candles you can eat.
+- ✓ The soup was cold but still eatable. *(not nice, but not too bad to eat)*
+
+### `basically` means "in essence", not "most of the time"
+
+`basically` boils something down to its main point: *it is basically a big
+calculator*. For what usually happens, with some exceptions, say `mostly`,
+`normally` or `for the most part`.
+
+- ✗ Visitors sometimes get in free, but basically they buy a ticket.
+- ✓ Visitors sometimes get in free, but normally they buy a ticket.
+- ✓ A museum is basically a library of things. *(in essence)*
 
 ## Spelling
 
