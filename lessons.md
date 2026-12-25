@@ -1063,6 +1063,16 @@ Chaining the endings (`… as possible as you can`) says it twice.
 - ✓ Make the charts as clear as possible.
 - ✓ Make the charts as clear as you can.
 
+### You update a thing `to` its new version; `to use` names what it works with
+
+After `update X to`, a noun says which version X ends up at. `update X to use Y`
+says that X itself uses Y, so Y has to be something else, not a newer X.
+
+- ✗ Update the printer drivers to use their latest ones.
+- ✓ Update the printer drivers to their latest versions.
+- ✓ Update the office computers to use the latest printer drivers. — the
+  computers use the drivers
+
 ## Countable and uncountable nouns
 
 ### `practice` takes no plural in the "training" sense
