@@ -1951,3 +1951,22 @@ quiet`, or its volume is `too low`. The way up is `louder`, not "less silent".
 
 `too silent` does exist, but for silence that feels wrong: *the forest was too
 silent, as if every bird had left*.
+
+### Two users of one thing `share` it; `together` needs both of them in the sentence
+
+`together` describes a group doing something as one, so the sentence has to
+name the group: *we cook together*. When the other user is not in the
+sentence, `together` has nobody to join. Say `share X with Y`.
+
+- ✗ Can I use the printer together?
+- ✓ Can I share the printer with the design team?
+- ✓ The design team and I use the printer together.
+
+### `alone` meaning "only this" goes right after its noun
+
+After a noun, `alone` means "this and nothing else counted": *the frame alone
+cost a fortune*. At the end of the sentence, away from that noun, it means
+"with nobody else" and seems to describe the subject.
+
+- ✗ Forty minutes seems too long alone. *(for the soup)*
+- ✓ Forty minutes for the soup alone seems too long.
