@@ -484,6 +484,11 @@ service that hosts the documents is the surface: *on the wiki*, *on GitHub*.
 - ✓ The setup steps are in the manual.
 - ✓ The manual is on the company wiki. — the site it lives on
 
+The web and the internet are places of the same kind: `on the web`, `online`.
+
+- ✗ The bus times are in the web.
+- ✓ The bus times are on the web.
+
 ### An island is somewhere you are `on`, not `in`
 
 An island is ground you stand on, so it takes `on`, as a beach, a farm or a
@@ -1980,3 +1985,13 @@ cost a fortune*. At the end of the sentence, away from that noun, it means
 
 - ✗ Forty minutes seems too long alone. *(for the soup)*
 - ✓ Forty minutes for the soup alone seems too long.
+
+### To clear up an earlier request, say `I meant`, not `I mean to`
+
+`mean to do` is about intention: *I mean to call her tonight* says you plan to
+do it yourself. To explain what an earlier message was asking for, use the past
+`I meant`, with a noun, an `-ing` form or a clause after it.
+
+- ✗ I mean to paint the fence, not the door. *(correcting a request to a painter)*
+- ✓ I meant the fence, not the door.
+- ✓ I meant that you should paint the fence.
