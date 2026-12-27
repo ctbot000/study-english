@@ -1773,6 +1773,9 @@ takes the noun as a modifier instead.
 - ✓ The wind noise kept me awake. I love the smell of snow.
 - ✓ a rainy afternoon, a windy coast, a snowy village
 
+The test is whether the thing *has* that weather. An afternoon can be rainy; a
+sound cannot, because the sound is the rain.
+
 ### Weather verbs take `it`: a place where it rains, not a place that rains
 
 `rain`, `snow`, `hail` and `thunder` have no doer, so their subject is the empty
@@ -1783,9 +1786,6 @@ itself do the raining.
 - ✗ They moved to a town that hardly ever rains.
 - ✓ They moved to a town where it hardly ever rains.
 - ✓ April is the month when it hails.
-
-The test is whether the thing *has* that weather. An afternoon can be rainy; a
-sound cannot, because the sound is the rain.
 
 ### A relative clause leaves a gap; it does not repeat the noun as a pronoun
 
