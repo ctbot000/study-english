@@ -1178,6 +1178,18 @@ results*, *two visual representations*. For pictures in a document,
 - ✓ The report should include visual representations.
 - ✓ The report should include charts and diagrams.
 
+### `support` for a feature is uncountable: count the things supported
+
+When a program can work with something, it has `support for` it. This `support`
+takes no `a`, no `another` and no plural, and in general it takes no `the`
+either: *add support for*, *drop support for*. It belongs to the program. What
+you buy, install or set up is the thing itself.
+
+- ✗ I bought another printer support, so please add it.
+- ✓ I bought another printer, so please add support for it.
+- ✗ The editor dropped the support for tabs.
+- ✓ The editor dropped support for tabs.
+
 ### A way of communicating takes no plural: `by text and voice`
 
 Named as a channel or mode, `text`, `voice`, `email`, `phone` and `video` are
