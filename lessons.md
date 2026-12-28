@@ -869,6 +869,20 @@ clause's subject is the thing being compared, so the participle is the passive
 The short form is fine when the subjects genuinely match: *once merged, the branch
 can be deleted* works, because the branch is the thing merged.
 
+### A fact that should have prevented the other takes `even though`, not `while`
+
+`while` says that two things go on at the same time, or sets two facts side by
+side. It does not say that one is surprising because of the other. For that, use
+`even though` or `although`.
+
+- ✗ The heater is still on while the room has reached 25 degrees.
+- ✓ The heater is still on even though the room has reached 25 degrees.
+- ✓ The heater stays on while the shop is open. — at the same time
+- ✓ The bedroom is warm, while the kitchen is cold. — two facts side by side
+
+The present perfect is a hint: what *has* already happened is not going on beside
+anything, so `while` is rarely the word in front of it.
+
 ### An imperative tells the reader to act, so name the doer when it is not them
 
 An English imperative has an understood subject, and that subject is always
