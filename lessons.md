@@ -281,13 +281,15 @@ the shorter and more natural form is an object plus a `to`-infinitive.
 `hope` has no object-plus-infinitive form, so it keeps the clause: *we hoped
 (that) the rain would stop*, not *we hoped the rain to stop*.
 
-### A plain present states a fact; to ask for a change, use `should` or `have`
+### A plain present states a fact and `could` only suggests; to ask for a change, use `should` or `have`
 
 A simple present sentence about a program or a character says that it already
 behaves that way. When you are describing how you want it to behave, the reader
-cannot tell the wish from a report, and may think nothing needs doing.
+cannot tell the wish from a report, and may think nothing needs doing. `could`
+goes wrong the other way: it offers an idea that the reader is free to drop.
 
 - ✗ The shopkeeper also sells umbrellas. *(meant as a request)*
+- ✗ The shopkeeper could also sell umbrellas. *(meant as a requirement)*
 - ✓ The shopkeeper should also sell umbrellas.
 - ✓ Have the shopkeeper sell umbrellas too.
 
@@ -1239,6 +1241,17 @@ needs a singular countable noun after it. For several more things, drop the
 The exception is a number between them, which makes the group one bundle:
 *another two chairs*, *another three days*.
 
+### `any` meaning "whichever one you like" takes a singular noun
+
+In a plain statement, `any` picks one freely from all of them, so a countable
+noun after it is singular. The plural belongs to questions and negatives, where
+`any` asks whether there are some at all.
+
+- ✗ The charger works with any phones.
+- ✓ The charger works with any phone.
+- ✓ Do you have any phones that charge faster?
+- ✓ We don't sell any phones.
+
 ### `as many` counts things; `as much` measures an amount
 
 `as many … as` goes with plural countable nouns and `as much … as` with
@@ -1841,6 +1854,16 @@ has no job to do. If the noun is a place or a setting, the link is `where` (or
 
 Read the clause on its own: *nobody locks their doors* is a sentence already, so
 it needs `where`; *sells handmade cups* lacks a subject, so `that` fits.
+
+### `who` is for people; a machine, a program or a company takes `that`
+
+A thing stays a thing even when it does a person's job, so the clause that
+describes it starts with `that` (or `which` after a comma). The pronoun later in
+the text agrees: `that` goes with `it`, `who` with `they`, `he` or `she`.
+
+- ✗ We bought a robot who waters the plants. It runs at night.
+- ✓ We bought a robot that waters the plants. It runs at night.
+- ✓ We hired a gardener who waters the plants. She comes at night.
 
 ### `also`, `always`, `only` and `never` go after the first auxiliary
 
