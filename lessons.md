@@ -115,6 +115,20 @@ where work happens are treated like `at school` or `in bed`: no article.
 The article comes back with a noun that names one specific thing: *the CI run
 for that commit*, *the production database*, *the staging server*.
 
+### `all` goes straight before a number, with no `the`: `all four`
+
+`all` takes `the` before a plural noun: *all the windows*. With a number in
+between, or a number alone, `the` drops out.
+
+- ✗ She watered all the four plants.
+- ✓ She watered all four plants. / She watered all the plants.
+- ✗ There were six cakes, and the children ate all the six.
+- ✓ There were six cakes, and the children ate all six.
+
+To say which group you mean, put `of` after the number: *all four of the
+plants*, *all four of my plants*. For two, the word is `both`, again with no
+`the`: *both plants*.
+
 ### `On second thought` is a fixed phrase with no article
 
 The idiom for changing your mind is `on second thought` (British English also
