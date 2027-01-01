@@ -1088,6 +1088,16 @@ To stress that you did something yourself, keep `I` as the subject and add
 - ✓ I reviewed the invoices myself.
 - ✓ I reviewed the invoices by myself. *(alone, with no one helping)*
 
+### To say two things match in degree, use `as … as`, not the adjective with `like`
+
+`like` after a noun or verb says what kind of thing it resembles: *it looks
+like marble*. Once there is an adjective and the point is how much of it there
+is, wrap the adjective in `as … as`.
+
+- ✗ Make the soup taste spicy like the stew.
+- ✓ Make the soup taste as spicy as the stew.
+- ✓ Make the soup taste like the stew. — no adjective, so `like` is right
+
 ### `as … as possible` and `as … as you can` are two patterns; use one
 
 Each is complete and means "to the greatest degree": *as clear as possible*,
@@ -1498,6 +1508,17 @@ something that looks more like the real thing, say `realistic` or `lifelike`.
 - ✗ Make the trees in the game fancier, like real trees.
 - ✓ Make the trees in the game more realistic, like real trees.
 - ✓ Make the menu fancier, with gold borders and a script font. — elaborate, not true to life
+
+### You `watch` a video; you `see` what comes into view
+
+`watch` is for giving attention to something that moves or unfolds over time: a
+video, a match, a demo. `see` is for noticing, or for having been to a film or a
+show: *I saw that film last year*. As an instruction, `see` mostly means "refer
+to": *see page 4*.
+
+- ✗ See the recording and write down each step.
+- ✓ Watch the recording and write down each step.
+- ✓ See the appendix for the full list. — refer to it
 
 ### `opposite` needs something to be opposite to; a thing turned round is `backwards`
 
