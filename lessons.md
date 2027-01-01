@@ -1692,6 +1692,18 @@ a modifier means given or done before the event.
 
 `basic` pairs with `advanced`: *from basic to advanced topics*.
 
+### A sign of what is about to happen is a `warning`, not a `pre-signal`
+
+`pre-signal`, `pre-notice` and `pre-alarm` are not everyday English. A sign that
+comes before the event is a `warning`, or `advance` with a noun: *advance
+notice*. The thing that gives the sign follows `warning` directly, not
+behind a `with`: `a warning bell`, `a warning light`.
+
+- ✗ The oven gives a pre-signal with a beep before it switches off.
+- ✓ The oven gives a warning beep before it switches off.
+- ✗ Nobody on our street got a pre-notice about the road works.
+- ✓ Nobody on our street got advance notice of the road works.
+
 ### `whole` goes with a singular noun; for a plural, use `all`
 
 `the whole` means all of one thing: *the whole book*, *the whole morning*. For
