@@ -47,6 +47,14 @@ no different.
 - ✗ The handbook should list teachers' phone numbers. — this school's teachers
 - ✓ The handbook should list the teachers' phone numbers.
 
+An `-ing` noun can be either. As an activity it is uncountable: *painting calms
+me*. As the thing that comes out of the activity, it is countable and needs the
+article.
+
+- ✗ The architect sent us detailed drawing of the kitchen.
+- ✓ The architect sent us a detailed drawing of the kitchen. — a sheet of paper
+- ✓ Technical drawing is taught in the second year. — the activity
+
 A noun followed by its number is another exception. The number makes it a name,
 and a name takes no article. An ordinal in front works the other way round and
 does take `the`.
