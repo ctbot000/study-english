@@ -2102,3 +2102,13 @@ do it yourself. To explain what an earlier message was asking for, use the past
 - ✗ I mean to paint the fence, not the door. *(correcting a request to a painter)*
 - ✓ I meant the fence, not the door.
 - ✓ I meant that you should paint the fence.
+
+### To check what someone meant by a word, ask `By "X", do you mean …?`
+
+The person means something; the word is only what they used. So `you` is the
+subject, and the word goes after `by`. What follows `mean` is a noun or an `-ing`
+form, because `mean to do` is about intention.
+
+- ✗ Your "later" means to wait until Friday, right?
+- ✓ By "later", you mean waiting until Friday, right?
+- ✓ By "the usual place", do you mean the café?
